@@ -1,3 +1,11 @@
+# React Native Flexbox Lab
+
+Interactive mobile layout exercise demonstrating flexWrap, flexible growth and shrink behavior. The main component is `src/components/FlexboxDemoApp.js`, with switches and visual examples.
+
+Install npm dependencies and consult package scripts and native environment requirements. Verify on target devices; preserve original credits.
+
+## Previous documentation
+
 # 📱 Flexbox Demo App
 
 Um app React Native moderno que demonstra as principais propriedades do Flexbox de forma interativa e educativa.
